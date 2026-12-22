@@ -1,22 +1,25 @@
-# Sadgee Pandey — Analytics Portfolio
+# Sadgee Pandey — Analytics & Decision Science Portfolio
 
-This repository contains the source of my personal portfolio website, featuring projects in analytics, machine learning, decision support, marketing and supply chain optimization.
+Personal portfolio featuring analytics, machine learning, business intelligence, operations research, and self-service analytical tools.
 
 - [Portfolio homepage](https://sadgee.github.io/)
-- [Website source](index.html)
 - [GitHub profile](https://github.com/sadgee)
 - [LinkedIn](https://www.linkedin.com/in/sadgee/)
 
 ## Run locally
 
-Download and open `index.html` in a browser. The page is a self-contained static site, with external Google Fonts used for typography. There is no server-side component.
+Download and open [index.html](index.html) in a modern browser. The portfolio is a self-contained HTML, CSS, and JavaScript site, with no external frontend dependencies, server, API keys, or account required.
 
-## Selected repositories
+## Deploy on GitHub Pages
 
-- [Deloitte Decision Intelligence](https://github.com/sadgee/deloitte-decision-intelligence)
-- [Patient Flow Operations](https://github.com/sadgee/patient-flow-ops-framework)
-- [Supply Chain Analytics](https://github.com/sadgee/Supply-Chain-Analytics)
-- [Customer Segmentation](https://github.com/sadgee/Customer-Data-Analysis-with-KMeans-Cluster)
-- [Rollcall](https://github.com/sadgee/rollcall-attendance-manager)
+The intended site source is the repository's `main` branch and root directory. In repository **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. Future edits to `index.html` can be published through GitHub Pages.
 
-Academic team projects retain the original contributor attributions and applicable data/IP terms.
+## Portfolio content
+
+The homepage includes responsive project cards with category filters, project-specific evidence and limitations, expandable case summaries, direct repository links where available, and a technical toolkit and contact section.
+
+Academic team work is identified as such. Reported model accuracy, synthetic simulation outcomes and financial case-model results are not production or client outcomes. Projects that do not have standalone public repositories are identified as coursework summaries.
+
+## Update
+
+Edit `index.html` and commit the change. All frontend styling and behavior are contained in that file.
